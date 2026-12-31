@@ -1,0 +1,6 @@
+:where(:root) {
+  --line-color: #fff;
+  --line-opacity: .16;
+  --tile: 240px;
+  --grad: linear-gradient(135deg, #1d2633, #46586b 55%, #232a36);
+}

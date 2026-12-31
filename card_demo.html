@@ -1,0 +1,191 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/damascus-defaults.css">
+<link rel="stylesheet" href="css/damascus-diamondback-1.css">
+<link rel="stylesheet" href="css/damascus-basketweave-1.css">
+<link rel="stylesheet" href="css/damascus-ladder-1.css">
+<link rel="stylesheet" href="css/damascus-diamondback-2.css">
+<link rel="stylesheet" href="css/damascus-dot-matrix-1.css">
+<link rel="stylesheet" href="css/damascus-spirograph-1.css">
+<link rel="stylesheet" href="css/damascus-raindrop-1.css">
+<link rel="stylesheet" href="css/damascus-herringbone-1.css">
+<link rel="stylesheet" href="css/damascus-reptilian-1.css">
+<link rel="stylesheet" href="css/damascus-vines-roses-1.css">
+<link rel="stylesheet" href="css/damascus-razorwire-1.css">
+<link rel="stylesheet" href="css/damascus-random-1.css">
+<link rel="stylesheet" href="css/damascus-typhoon-1.css">
+<link rel="stylesheet" href="css/damascus-fireball-1.css">
+<link rel="stylesheet" href="css/damascus-sharktooth-1.css">
+<link rel="stylesheet" href="css/damascus-random-pressed.css">
+<link rel="stylesheet" href="css/damascus-ladder-2.css">
+<link rel="stylesheet" href="css/damascus-raindrop-2.css">
+<link rel="stylesheet" href="css/damascus-dot-matrix-2.css">
+<link rel="stylesheet" href="css/damascus-vines-roses-2.css">
+<link rel="stylesheet" href="css/damascus-herringbone-2.css">
+<link rel="stylesheet" href="css/damascus-sharktooth-2.css">
+<link rel="stylesheet" href="css/damascus-diamondback-3.css">
+<link rel="stylesheet" href="css/damascus-random-2.css">
+<link rel="stylesheet" href="css/damascus-typhoon-2.css">
+<link rel="stylesheet" href="css/damascus-fireball-2.css">
+<link rel="stylesheet" href="css/damascus-razorwire-2.css">
+<link rel="stylesheet" href="css/damascus-spirograph-2.css">
+<link rel="stylesheet" href="css/damascus-reptilian-2.css">
+<link rel="stylesheet" href="css/damascus-basketweave-2.css">
+<link rel="stylesheet" href="css/damascus-basketweave-3.css">
+<link rel="stylesheet" href="css/damascus-ladder-3.css">
+<link rel="stylesheet" href="css/damascus-diamondback-4.css">
+<link rel="stylesheet" href="css/damascus-herringbone-3.css">
+<link rel="stylesheet" href="css/damascus-dot-matrix-3.css">
+<link rel="stylesheet" href="css/damascus-spirograph-3.css">
+<link rel="stylesheet" href="css/damascus-raindrop-3.css">
+<link rel="stylesheet" href="css/damascus-vines-roses-3.css">
+<link rel="stylesheet" href="css/damascus-random-3.css">
+<link rel="stylesheet" href="css/damascus-razorwire-3.css">
+<link rel="stylesheet" href="css/damascus-reptilian-3.css">
+<link rel="stylesheet" href="css/damascus-typhoon-3.css">
+<link rel="stylesheet" href="css/damascus-fireball-3.css">
+<link rel="stylesheet" href="css/damascus-sharktooth-3.css">
+<link rel="stylesheet" href="css/damascus-flow.css">
+<link rel="stylesheet" href="css/damascus-raindrop-4.css">
+<link rel="stylesheet" href="css/damascus-waves.css">
+<style>
+  /* Add class "holo" to any damascus element, then load holo.js */
+  .holo {
+    --mx: 50%;
+    --my: 50%;
+    --rx: 0deg;
+    --ry: 0deg;
+    --shine: .65;
+    transform: perspective(800px) rotateX(var(--rx)) rotateY(var(--ry));
+    transition: transform .25s ease-out;
+  }
+
+  /* rainbow foil, visible only on the steel lines */
+  .holo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background:
+      radial-gradient(circle at var(--mx) var(--my), #fff9, transparent 45%),
+      linear-gradient(115deg, #ff5f6d, #ffc371, #7dff9b, #54d6ff, #9b7bff, #ff5fd2, #ff5f6d);
+    background-size: 100% 100%, 300% 300%;
+    background-position: 0 0, var(--mx) var(--my);
+    -webkit-mask-image: var(--mask, linear-gradient(transparent, transparent));
+    mask-image: var(--mask, linear-gradient(transparent, transparent));
+    -webkit-mask-size: var(--tile) var(--tile);
+    mask-size: var(--tile) var(--tile);
+    mix-blend-mode: screen;
+    filter: saturate(1.35);
+    opacity: var(--shine);
+    transition: opacity .25s;
+  }
+
+  .holo:hover {
+    --shine: 1;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .holo {
+      transform: none;
+      transition: none;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+    align-content: center;
+    padding: 24px;
+    background: #0f1014;
+    color: #fff;
+    font: 600 18px system-ui
+  }
+
+  .card span {
+    position: relative;
+    z-index: 1;
+  }
+
+  .card {
+    width: 260px;
+    height: 364px;
+    border-radius: 14px;
+    display: flex;
+    align-items: end;
+    padding: 16px;
+    box-sizing: border-box;
+    touch-action: none;
+    --line-opacity: .3
+  }
+</style>
+<div class="card damascus-basketweave-1 holo"><span>basketweave-1</span></div>
+<div class="card damascus-basketweave-2 holo"><span>basketweave-2</span></div>
+<div class="card damascus-basketweave-3 holo"><span>basketweave-3</span></div>
+<div class="card damascus-diamondback-1 holo"><span>diamondback-1</span></div>
+<div class="card damascus-diamondback-2 holo"><span>diamondback-2</span></div>
+<div class="card damascus-diamondback-3 holo"><span>diamondback-3</span></div>
+<div class="card damascus-diamondback-4 holo"><span>diamondback-4</span></div>
+<div class="card damascus-dot-matrix-1 holo"><span>dot-matrix-1</span></div>
+<div class="card damascus-dot-matrix-2 holo"><span>dot-matrix-2</span></div>
+<div class="card damascus-dot-matrix-3 holo"><span>dot-matrix-3</span></div>
+<div class="card damascus-fireball-1 holo"><span>fireball-1</span></div>
+<div class="card damascus-fireball-2 holo"><span>fireball-2</span></div>
+<div class="card damascus-fireball-3 holo"><span>fireball-3</span></div>
+<div class="card damascus-flow holo"><span>flow</span></div>
+<div class="card damascus-herringbone-1 holo"><span>herringbone-1</span></div>
+<div class="card damascus-herringbone-2 holo"><span>herringbone-2</span></div>
+<div class="card damascus-herringbone-3 holo"><span>herringbone-3</span></div>
+<div class="card damascus-ladder-1 holo"><span>ladder-1</span></div>
+<div class="card damascus-ladder-2 holo"><span>ladder-2</span></div>
+<div class="card damascus-ladder-3 holo"><span>ladder-3</span></div>
+<div class="card damascus-raindrop-1 holo"><span>raindrop-1</span></div>
+<div class="card damascus-raindrop-2 holo"><span>raindrop-2</span></div>
+<div class="card damascus-raindrop-3 holo"><span>raindrop-3</span></div>
+<div class="card damascus-raindrop-4 holo"><span>raindrop-4</span></div>
+<div class="card damascus-random-1 holo"><span>random-1</span></div>
+<div class="card damascus-random-2 holo"><span>random-2</span></div>
+<div class="card damascus-random-3 holo"><span>random-3</span></div>
+<div class="card damascus-random-pressed holo"><span>random-pressed</span></div>
+<div class="card damascus-razorwire-1 holo"><span>razorwire-1</span></div>
+<div class="card damascus-razorwire-2 holo"><span>razorwire-2</span></div>
+<div class="card damascus-razorwire-3 holo"><span>razorwire-3</span></div>
+<div class="card damascus-reptilian-1 holo"><span>reptilian-1</span></div>
+<div class="card damascus-reptilian-2 holo"><span>reptilian-2</span></div>
+<div class="card damascus-reptilian-3 holo"><span>reptilian-3</span></div>
+<div class="card damascus-sharktooth-1 holo"><span>sharktooth-1</span></div>
+<div class="card damascus-sharktooth-2 holo"><span>sharktooth-2</span></div>
+<div class="card damascus-sharktooth-3 holo"><span>sharktooth-3</span></div>
+<div class="card damascus-spirograph-1 holo"><span>spirograph-1</span></div>
+<div class="card damascus-spirograph-2 holo"><span>spirograph-2</span></div>
+<div class="card damascus-spirograph-3 holo"><span>spirograph-3</span></div>
+<div class="card damascus-typhoon-1 holo"><span>typhoon-1</span></div>
+<div class="card damascus-typhoon-2 holo"><span>typhoon-2</span></div>
+<div class="card damascus-typhoon-3 holo"><span>typhoon-3</span></div>
+<div class="card damascus-vines-roses-1 holo"><span>vines-roses-1</span></div>
+<div class="card damascus-vines-roses-2 holo"><span>vines-roses-2</span></div>
+<div class="card damascus-vines-roses-3 holo"><span>vines-roses-3</span></div>
+<div class="card damascus-waves holo"><span>waves</span></div>
+<script>// Borrows each element's damascus mask and makes the foil follow the pointer.
+  document.querySelectorAll('.holo').forEach(el => {
+    const s = getComputedStyle(el, '::before');
+    el.style.setProperty('--mask', s.maskImage || s.webkitMaskImage);
+    el.addEventListener('pointermove', e => {
+      const r = el.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      el.style.setProperty('--mx', `${x * 100}%`);
+      el.style.setProperty('--my', `${y * 100}%`);
+      el.style.setProperty('--rx', `${(0.5 - y) * 14}deg`);
+      el.style.setProperty('--ry', `${(x - 0.5) * 14}deg`);
+    });
+    el.addEventListener('pointerleave', () =>
+      ['--mx', '--my', '--rx', '--ry'].forEach(p => el.style.removeProperty(p)));
+  });
+</script>

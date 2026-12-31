@@ -1,0 +1,19 @@
+:where(.damascus-herringbone-1) {
+  position: relative;
+  isolation: isolate;
+  background: var(--grad, linear-gradient(135deg, #1d2633, #46586b 55%, #232a36));
+}
+.damascus-herringbone-1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+  background: var(--line-color, #fff);
+  opacity: var(--line-opacity, .16);
+  -webkit-mask-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAeAAAAHgAgMAAAAAulYGAAAADFBMVEUAAAAAAAAAAAAAAAA16TeWAAAABHRSTlMAVar/oA4xLwAAAbtJREFUeNrt27EJAlEQBND1i5eqsc1cGxZhL2ZWIhhZgxWIiblgooGeNVxyE/iW5RcgD06YnRpuy28FnlaPGirxmMlmX11kq69zZKs2t8y2d2h3h4psvaqLLFxwwQUXXHDBBRdccMEFF1xwwQUXXHDBBdeInS/Wp8iKKKab4bL8JJ5Wq5pV4GmpX1q2+AfThcLF2Eci9lls/f0a2dhfn/lze4wsXHDBBRdccMEFF1xwwQUXXHDBBRdccMEF1xhcsRKOkS3KFmWLeot6i+653HPBBRdccMEFF1xwwQUXXHDBBRdccMEFF1x6i3qLskXZomxRb1Fv0T2Xey644IILLrjgggsuuOCCCy644IILLrjggktvUW9RtihblC3qLeotuudyzwUXXHDBBRdccMEFF1xwwQUXXHDBBRdccOkt6i3KFmWLskWjt+ieyz0XXHDBBRdccMEFF1xwwQUXXHDBBRdccMEFl96ibFG2KFs0eotObtxzueeCCy644IILLrjgggsuuOCCCy644IILLrj0Fo1sUbZo9Bad3Ljncs8FF1xwwQUXXHDBBRdccMEFF1xwwQUXXHDpLRrZ4rjnBwow+POrIdoAAAAAAElFTkSuQmCC");
+  mask-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAeAAAAHgAgMAAAAAulYGAAAADFBMVEUAAAAAAAAAAAAAAAA16TeWAAAABHRSTlMAVar/oA4xLwAAAbtJREFUeNrt27EJAlEQBND1i5eqsc1cGxZhL2ZWIhhZgxWIiblgooGeNVxyE/iW5RcgD06YnRpuy28FnlaPGirxmMlmX11kq69zZKs2t8y2d2h3h4psvaqLLFxwwQUXXHDBBRdccMEFF1xwwQUXXHDBBdeInS/Wp8iKKKab4bL8JJ5Wq5pV4GmpX1q2+AfThcLF2Eci9lls/f0a2dhfn/lze4wsXHDBBRdccMEFF1xwwQUXXHDBBRdccMEF1xhcsRKOkS3KFmWLeot6i+653HPBBRdccMEFF1xwwQUXXHDBBRdccMEFF1x6i3qLskXZomxRb1Fv0T2Xey644IILLrjgggsuuOCCCy644IILLrjggktvUW9RtihblC3qLeotuudyzwUXXHDBBRdccMEFF1xwwQUXXHDBBRdccOkt6i3KFmWLskWjt+ieyz0XXHDBBRdccMEFF1xwwQUXXHDBBRdccMEFl96ibFG2KFs0eotObtxzueeCCy644IILLrjgggsuuOCCCy644IILLrj0Fo1sUbZo9Bad3Ljncs8FF1xwwQUXXHDBBRdccMEFF1xwwQUXXHDpLRrZ4rjnBwow+POrIdoAAAAAAElFTkSuQmCC");
+  -webkit-mask-size: var(--tile, 240px) var(--tile, 240px);
+  mask-size: var(--tile, 240px) var(--tile, 240px);
+}
